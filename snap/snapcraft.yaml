@@ -9,18 +9,17 @@ description: |
   and commit details, which makes it suitable for demos, screensavers and
   reviewing how a change was written.
 
-  **Examples**
+  **Getting started**
+
+  Run it in a Git repository:
 
      gitlogue
      gitlogue --commit HEAD~5 --speed 15
      gitlogue --author "jane" --theme nord
 
-  **File access**
+  **Access**
 
-  gitlogue can replay repositories in your home directory. To also use
-  repositories on USB drives and other removable media (/media, /mnt), run:
-
-     sudo snap connect gitlogue:removable-media
+  gitlogue can replay repositories in your home directory.
 license: ISC
 grade: stable
 confinement: strict
